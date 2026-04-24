@@ -1,0 +1,1 @@
+ALTER TABLE `vehicles` MODIFY COLUMN `price` int;
